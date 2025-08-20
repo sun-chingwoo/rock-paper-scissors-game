@@ -1,0 +1,64 @@
+*,
+*::before,
+*::after {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+    user-select: none;
+}
+
+body {
+    text-align:center;
+    background-color:beige;
+}
+
+h1{
+    margin-top:30px;
+    margin-bottom:20px;
+}
+
+#rules,#rock,#paper,#scissor{
+    border: 2px solid black;
+    border-radius: 5px;
+    max-width: 450px;
+    margin:auto;
+    background-color: gold;    
+    padding:5px;
+    cursor:pointer;
+}
+
+.hid {
+    display:none;
+}
+
+.hid.show {
+    display:block;
+}
+
+#score{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+#game {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+#mess{ 
+    margin-top: 25px;
+    background-color:goldenrod;
+    padding: 8px;
+}
+
+.end{
+    display:block;
+}
+
+.hidden {
+    display:none;
+}
